@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "project": "proofs",
+ "modules": [
+  "Bui"
+ ],
+ "claims": [
+  {
+   "says": "For well-formed declarations, the modelled Rust cascade_order lists a normal declaration y after x exactly when CSS Cascade 5 says y wins (origin, element-attached, layer, specificity, order).",
+   "theorem": "Bui.normal_order_is_the_cascade",
+   "about": "model"
+  },
+  {
+   "says": "For well-formed declarations, the modelled Rust cascade_order lists an important declaration y after x exactly when CSS Cascade 5 says y wins, with origins and layers reversed.",
+   "theorem": "Bui.important_order_is_the_cascade",
+   "about": "model"
+  },
+  {
+   "says": "In the model of the Rust spec_of selector specificity, an :is() selector is lexicographically at least as specific as each of its arguments.",
+   "theorem": "Bui.is_ge_argument",
+   "about": "model"
+  },
+  {
+   "says": "In the model of the Rust spec_of selector specificity, adding a simple selector to a compound selector never lowers its specificity.",
+   "theorem": "Bui.compound_monotone",
+   "about": "model"
+  }
+ ]
+}
